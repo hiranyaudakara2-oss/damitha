@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAMITHA</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+    <!-- Custom Neon Blue Cursor -->
+    <div class="cursor-dot"></div>
+    <div class="cursor-outline"></div>
+
+    <!-- Loading Screen -->
+    <div id="loader">
+        <div class="spinner"></div>
+    </div>
+
+    <!-- Navigation Bar -->
+    <nav id="navbar">
+        <div class="logo">DAMITHA<span>.</span></div>
+        <ul class="nav-links">
+            <li><a href="#home">HOME</a></li>
+            <li><a href="#my-work">MY WORK</a></li>
+            <li><a href="#about-me">ABOUT ME</a></li>
+        </ul>
+    </nav>
+
+    <!-- Home Section -->
+    <section id="home">
+        <div class="hero-content">
+            <div class="profile-container">
+                <div class="rotating-ring"></div>
+                <!-- ඔයාගේ Profile පින්තූරය මෙතනට දාන්න -->
+                <img src="image/logo.PNG" alt="Profile Picture" class="profile-img">
+            </div>
+            <h1 class="fade-in-text">Creative Graphic Designer</h1>
+            <p class="fade-in-text delay">Bringing your ideas to life with stunning visuals.</p>
+        </div>
+    </section>
+
+    <!-- My Work Section -->
+    <section id="my-work">
+        <h2 class="section-title">MY WORK</h2>
+        <div class="work-grid">
+            
+            <!-- Item 1 (Click කරාම project1.html එකට යයි) -->
+            <div class="work-card" onclick="window.location.href='project1.html';">
+                <img src="image/POST 05.PNG" alt="Brand Identity">
+                <div class="card-content">
+                    <h3>SOCIAL MIDEA POST </h3>
+                    <p>Modern and sleek post design for a tech startup.</p>
+                    <span class="view-btn">View More</span>
+                </div>
+            </div>
+
+            <!-- Item 2 -->
+            <div class="work-card" onclick="window.location.href='project1.html';">
+                <img src="image/YT01.jpeg" alt="Social Media Kit">
+                <div class="card-content">
+                    <h3>Social Media Thumbnail </h3>
+                    <p>Social media designs for marketing campaigns.</p>
+                    <span class="view-btn">View More</span>
+                </div>
+            </div>
+
+            <!-- Item 3 -->
+            <div class="work-card" onclick="window.location.href='project1.html';">
+                <img src="image/no01.jpeg" alt="UI/UX Design">
+                <div class="card-content">
+                    <h3>Other</h3>
+                    <p>User-friendly graphic design mockups.</p>
+                    <span class="view-btn">View More</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section id="about-me">
+        <div class="about-container">
+            <h2 class="section-title">ABOUT ME</h2>
+            <p>I am a passionate graphic designer specializing in crafting premium, visually striking digital and print media. I love working with glowing effects, modern typography, and clean layouts.</p>
+            
+            <div class="social-icons">
+                <!-- ඔයාගේ WhatsApp අංකය 94 එක්ක දාන්න (හිස්තැන් නැතුව) -->
+                <a href="https://wa.me/94763486797" target="_blank" class="icon whatsapp"><i class="fab fa-whatsapp"></i></a>
+                <a href="mailto:damithabandara50@gmail.com" target="_blank" class="icon email"><i class="fas fa-envelope"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 HIRUSA. All Rights Reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
